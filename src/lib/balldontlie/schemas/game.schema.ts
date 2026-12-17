@@ -6,7 +6,7 @@ const periodScoreSchema = z.int().nonnegative().nullable();
 
 export const gameSchema = z.object({
   id: z.int().positive(),
-  date: z.string(),
+  date: z.iso.date(),
   season: z.int(),
   status: z.string(),
   status_state: z.string(),

@@ -12,7 +12,7 @@ export async function fetchNBA<T extends z.ZodType>(
   if (!apiUrl || !apiKey) {
     throw new Error("Missing BALLDONTLIE environment variables");
   }
-  
+
   const response = await fetch(`${apiUrl}${endpoint}`, {
     headers: {
       Authorization: apiKey,
