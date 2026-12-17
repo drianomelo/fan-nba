@@ -1,9 +1,4 @@
-export interface PaginationMeta {
-  next_cursor?: number | null;
-  per_page: number;
-}
+import type { z } from "zod";
+import type { paginationMetaSchema } from "../schemas/pagination.schema";
 
-export interface PaginatedResponse<T> {
-  data: T[];
-  meta: PaginationMeta;
-}
+export type PaginationMeta = z.infer<typeof paginationMetaSchema>;

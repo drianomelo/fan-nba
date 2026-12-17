@@ -1,20 +1,9 @@
-import type { PaginatedResponse } from "./pagination";
-import type { TeamDTO } from "./team";
+import type { z } from "zod";
+import type {
+  playerSchema,
+  playersResponseSchema,
+} from "../schemas/player.schema";
 
-export interface PlayerDTO {
-  id: number;
-  first_name: string;
-  last_name: string;
-  position: string;
-  height: string;
-  weight: string;
-  jersey_number: string;
-  college: string;
-  country: string;
-  draft_year: number | null;
-  draft_round: number | null;
-  draft_number: number | null;
-  team: TeamDTO;
-}
+export type PlayerDTO = z.infer<typeof playerSchema>;
 
-export type PlayersResponse = PaginatedResponse<PlayerDTO>;
+export type PlayersResponse = z.infer<typeof playersResponseSchema>;
