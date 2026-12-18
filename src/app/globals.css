@@ -40,7 +40,7 @@
 
 @layer base {
   body {
-    @apply bg-background font-sans text-foreground;
+    @apply font-sans text-foreground;
   }
 
   h1,
@@ -50,5 +50,41 @@
   h5,
   h6 {
     @apply font-heading font-bold tracking-tight;
+  }
+}
+
+@layer components {
+  .header-nav {
+    --curve-size: 24px;
+  }
+
+  .header-nav::before,
+  .header-nav::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    width: var(--curve-size);
+    height: var(--curve-size);
+    pointer-events: none;
+  }
+
+  .header-nav::before {
+    right: calc(100% - 1px);
+
+    background: radial-gradient(
+      circle at bottom left,
+      transparent calc(var(--curve-size) - 1px),
+      var(--surface) var(--curve-size)
+    );
+  }
+
+  .header-nav::after {
+    left: calc(100% - 1px);
+
+    background: radial-gradient(
+      circle at bottom right,
+      transparent calc(var(--curve-size) - 1px),
+      var(--surface) var(--curve-size)
+    );
   }
 }

@@ -14,14 +14,16 @@ export function Header() {
   const rightItems = desktopItems.slice(2);
 
   return (
-    <header>
+    <header className="absolute left-1/2 top-0 z-50 w-max -translate-x-1/2">
       <nav
         aria-label="Navegação principal"
-        className="bg-surface rounded-b-2xl
+        className="
+        header-nav relative
+        bg-surface rounded-b-2xl
         mx-auto grid h-16 w-full
         grid-cols-[1fr_auto_1fr] items-center
         px-4 sm:px-6
-        lg:h-auto lg:max-w-fit lg:gap-x-10 lg:px-10 lg:pt-3 lg:pb-4
+        lg:h-auto lg:max-w-fit lg:gap-x-10 lg:px-10 lg:pt-1 lg:pb-4
       "
       >
         <div className="hidden lg:block">
