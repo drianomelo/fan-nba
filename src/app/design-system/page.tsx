@@ -1,4 +1,5 @@
 import { Logo } from "@/components/brand/Logo";
+import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 
 const colors = [
@@ -93,28 +94,54 @@ export default function DesignSystemPage() {
           <Button variant="ghost">Ghost</Button>
         </div>
 
+        <h2 className="text-3xl">Botões Pequenos</h2>
+
         <div className="flex flex-wrap items-center gap-4">
-          <Button size="sm">Primário - sm</Button>
-          
+          <Button size="sm">Primário</Button>
+
           <Button variant="secondary" size="sm">
-            Secundário - sm
+            Secundário
           </Button>
 
           <Button variant="ghost" size="sm">
-            Ghost - sm
+            Ghost
           </Button>
         </div>
 
+        <h2 className="text-3xl">Botões Desabilitados</h2>
+
         <div className="flex flex-wrap items-center gap-4">
-          <Button disabled>Primário - Disable</Button>
+          <Button disabled>Primário</Button>
 
           <Button variant="secondary" disabled>
-            Secundário - Disable
+            Secundário
           </Button>
 
           <Button variant="ghost" disabled>
-            Ghost - Disable
+            Ghost
           </Button>
+        </div>
+      </section>
+
+      <section className="space-y-5">
+        <h2 className="text-3xl">Badges</h2>
+        <div className="bg-background p-4 flex flex-wrap items-center gap-2">
+          <Badge variant="live">Ao vivo</Badge>
+
+          <Badge variant="scheduled">Agendado</Badge>
+
+          <Badge variant="finished">Encerrado</Badge>
+
+          <Badge variant="postponed">Adiado</Badge>
+        </div>
+        <div className="bg-surface p-4 flex flex-wrap rounded-card items-center gap-2">
+          <Badge variant="live">Ao vivo</Badge>
+
+          <Badge variant="scheduled">Agendado</Badge>
+
+          <Badge variant="finished">Encerrado</Badge>
+
+          <Badge variant="postponed">Adiado</Badge>
         </div>
       </section>
     </main>
